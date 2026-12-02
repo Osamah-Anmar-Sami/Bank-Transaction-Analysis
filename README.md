@@ -13,7 +13,9 @@ An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million
 
 ---
 
-## 🗂️ Dashboard Architecture (9 Report Pages)
+## 🗂️ Report Architecture (9 Pages)
+### Report Link : https://app.powerbi.com/groups/me/reports/99e1de1b-ab5d-4e57-bf6b-570e1250d9ed?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare
+
 
 ### 🏠 0. Home Page (Navigation Hub)
 - Central landing page set as the report landing page (`Page 1 of 9`), featuring an 8-card navigation grid with category icons, descriptive subtitles, custom hover tooltips (such as *"Forward To Monthly Transaction Page"*), and interactive page-navigation actions for one-click access to each analytical module.
