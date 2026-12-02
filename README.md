@@ -16,24 +16,27 @@ An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million
 ## 🗂️ Dashboard Architecture (9 Report Pages)
 
 ### 🏠 0. Home Page (Navigation Hub)
-- Central landing page featuring a clean 3×3 card navigation grid with custom icons, descriptive subtitles, and interactive page-navigation actions for one-click access to every analytical module (plus a reserved placeholder for future expansion).
+- Central landing page set as the report landing page (`Page 1 of 9`), featuring an 8-card navigation grid with category icons, descriptive subtitles, custom hover tooltips (such as *"Forward To Monthly Transaction Page"*), and interactive page-navigation actions for one-click access to each analytical module.
 
 ### 📈 1. Analysis Bank Transaction (Executive Overview)
 - **Hourly Cash Flow:** Area charts tracking **Hourly Deposits** (peaking around 1.0M) and **Hourly Withdrawals** across the 24-hour cycle.
 - **Demographic Breakdown:** Total transaction amount segmented by **Gender** (Female: $293M, Male: $279M), **Age Group** (led by 45–54 at $153M, followed by 35–44 at $115M and 55–64 at $111M), and **Income Tier** (led by $20,000–$40,000 at $212M and $40,000–$60,000 at $189M).
 - **Card & Payment Insights:** Spend distribution by **Card Type** (Debit: $326M, Credit: $226M, Prepaid: $20M), **Card Brand** (Mastercard: $288M, Visa: $219M, Amex: $47M, Discover: $18M), and **Payment Method** (Swipe: 287M, Chip: 195M, Online: 89M).
 
-### 📅 2. Yearly Analysis
+### 📅 2. Yearly Transaction Analysis
 - **Yearly Deposits vs. Withdrawals:** Multi-year comparison from 2010 to 2019 showing annual deposit and withdrawal volumes.
-- **Yearly Transaction Amount & YoY Growth:** Area and trend charts tracking long-term revenue progression (peaking around $60M between 2015–2018) and **Year-Over-Year Growth %** fluctuations.
+- **Yearly Transaction Amount & YoY Growth:** Area and trend charts tracking long-term revenue progression and **Year-Over-Year Growth %** fluctuations.
+- **KPI Cards:** Highlights **Total Amount** ($571.84M), **Previous Year Total Amount**, **YoY Growth %**, and **YTD Amount**.
 
-### 🗓️ 3. Quarterly Analysis
+### 🗓️ 3. Quarterly Transaction Analysis
 - **Quarterly Deposits vs. Withdrawals:** Seasonal comparison across Quarters 1 through 4 (highlighting Q3 peak volume at 3.25M).
 - **Quarterly Transaction Amount & QoQ Growth:** Time-series tracking of seasonal cash flows and **Quarter-Over-Quarter Growth %** stability.
+- **KPI Cards:** Displays **Quarterly Total Amount**, **Previous Quarter Total Amount**, **QoQ Growth %**, and **QTD Amount**.
 
-### 📆 4. Monthly Analysis
+### 📆 4. Monthly Transaction Analysis
 - **Monthly Deposits vs. Withdrawals:** Granular 12-month breakdown from January to December (with August peaking at 1.10M).
 - **Monthly Transaction Amount & MoM Growth:** Month-by-month performance tracking and **Month-Over-Month Growth %** trends.
+- **KPI Cards:** Displays **Monthly Total Amount**, **Previous Month Total Amount**, **MoM Growth %**, and **MTD Amount**.
 
 ### 🏆 5. Top And Bottom Clients
 - Dual-section visual ranking comparing the **Top 10 Highest-Spending Clients** (led by Client ID `96` at $2.45M, `1686` at $2.17M, and `1340` at $2.04M) against the **Bottom 10 Clients** (e.g., Client ID `1151` at $70K down to `1289` at $27K) using paired tables and bar charts.
@@ -45,23 +48,25 @@ An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million
 - Granular vendor-level lookup matrix and comparative bar chart displaying **Total Amount** and **Number of Transactions** per `Merchant ID` (led by Merchant ID `27092` at $53M) to identify high-revenue and high-frequency partners.
 
 ### 👥 8. Client Summarize
-- Complete customer-level matrix and ranked bar chart displaying **Total Amount** and **Number of Transactions** per `Client ID` for detailed individual account auditing.
+- Complete customer-level matrix and ranked bar chart displaying **Total Amount** and **Number of Transactions** per `Client ID` with dynamic hover tooltips (showing `client_id` and exact `Total Amount`) for detailed individual account auditing.
 
 ---
 
 ## 🎨 UI/UX Design Highlights
-- **Centralized Navigation:** Dedicated **Home Page** (`Page 1 of 9`) with interactive buttons and hover tooltips guiding users directly to each report section.
-- **Color-Coded Page Themes:** Each analytical page uses a distinct, cohesive color palette (Forest Green, Terracotta, Ochre Gold, Charcoal Slate, Navy/Cyan, Petrol Teal, Slate Indigo, and Maroon) to visually separate analytical domains.
+- **Centralized Navigation Hub (`Page 1 of 9`):** Dedicated **Home Page** set as the report landing page with an 8-card navigation grid, custom action tooltips (e.g., *"Forward To Monthly Transaction Page"*), and page-navigation actions leading directly to each report view.
+- **Color-Coded Page Themes:** Each report page uses a distinct, cohesive palette—Forest Green (`Analysis Bank Transaction`), Burnt Terracotta (`Yearly Transaction Analysis`), Ochre Gold (`Quarterly Transaction Analysis`), Charcoal Slate (`Monthly Transaction Analysis`), Navy & Cyan (`Top And Bottom Clients`), Petrol Teal (`Merchant City Summarize`), Slate Indigo (`Merchant Summarize`), and Deep Maroon (`Client Summarize`)—to visually separate analytical domains.
+- **KPI Summary Cards on Time-Series Pages:** **Yearly**, **Quarterly**, and **Monthly Transaction Analysis** pair multi-period deposit/withdrawal and growth charts with dedicated KPI cards (including Total Amount, Previous Period Total Amount, Growth %, and YTD/MTD/QTD metrics).
+- **Rich Interactive Tooltips & Cross-Visual Pairing:** Ranked tables and horizontal bar/column charts are paired side-by-side with dynamic hover tooltips (such as `client_id` and exact `Total Amount` callouts) for rapid drill-down inspection.
 
 ---
 
 ## 🛠️ Tools & Techniques Used
-- **Power BI Desktop:** Star-schema data modeling (`transactions_data`, `users_data`, `cards_data`, `Date`, and summary tables), interactive cross-filtering, custom tooltips, and button-driven page navigation.
-- **DAX:** Custom `_measures` for total transaction volume, transaction counts, deposits, withdrawals, period-over-period growth rates (YoY, QoQ, MoM), and top/bottom client rankings.
+- **Power BI Desktop:** Data modeling (`_measures`, `cards_data`, `city_summarize`, `client_summarize`, `Date`, `merchant_summarize`, `online_summarize`, `transactions_data`, and `users_data`), interactive cross-filtering, custom tooltips, and button-driven page navigation.
+- **DAX:** Custom measures for total transaction volume, transaction counts, deposits, withdrawals, period-over-period growth rates (YoY, QoQ, MoM), period-to-date/previous-period metrics, and top/bottom client rankings.
 
 ---
 
 ## 🚀 How to Use
 1. Clone this repository or download the `.pbix` file (tracked via **Git LFS**).
 2. Open the file in **Power BI Desktop**.
-3. Start on the **Home Page** and click any module card to jump directly to that report view, or use the **Year** and **Month** slicers on the analytical pages to filter results dynamically.
+3. Start on the **Home Page** and click any module card to jump directly to that report view, or use the **Year**, **Month**, **Quarter**, and **Date** slicers on the analytical pages to filter results dynamically.
