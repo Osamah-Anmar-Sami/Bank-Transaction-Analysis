@@ -36,8 +36,7 @@ An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million
 
 ## 🛠️ Tools & Techniques Used
 * **Power BI Desktop:** Data modeling, interactive cross-filtering, custom tooltips, and multi-page report navigation.
-* **Power Query (M):** Data cleaning, type standardization, and preparation of multi-million-row transactional records.
-* **DAX:** Custom measures for total transaction amount, transaction counts, negative transaction filtering, and dynamic ranking.
+* **DAX:** Custom measures for total transaction amount, transaction counts, deposits, withdrawals, and dynamic ranking.
 
 ---
 
