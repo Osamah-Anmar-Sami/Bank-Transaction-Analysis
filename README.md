@@ -1,4 +1,4 @@
-# Bank Transaction & Financial Behavior Analytics (Power BI)
+# Bank Transaction Analysis (Power BI)
 
 An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million bank transactions** totaling **$571.84M** across **1,219 unique clients** (2010–2019). Designed with a centralized **Home Page** navigation hub and color-coded analytical modules, the dashboard delivers executive visibility into customer demographics, card usage, time-series cash flows (yearly, quarterly, and monthly), merchant performance, and geographic revenue distribution.
 
