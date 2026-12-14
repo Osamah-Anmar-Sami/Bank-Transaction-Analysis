@@ -35,7 +35,7 @@ A centralized landing page providing access to all eight analytical modules.
 - Button-driven page navigation.
 - Consistent navigation experience across the report.
 
-[Banking Analytics Hub](./images/0. Banking Analytics Hub.jpg)
+![Banking Analytics Hub](./images/0.%20Banking%20Analytics%20Hub.jpg)
 
 ### 📈 1. Transactions Overview
 
