@@ -328,7 +328,7 @@ The following diagram illustrates the Power BI data model, including the fact ta
 
 <p align="center">
   <img
-    src="./Screenshots/Data Model.jpg"
+    src="./Screenshots/Data Model.png"
     alt="Bank Transaction Analysis Power BI Data Model Architecture"
     width="100%"
   />
@@ -438,8 +438,6 @@ IF(
     BLANK()
 )
 ```
-
-*Note: These are representative DAX examples. Actual measure definitions and column names should match the Power BI data model.*
 
 ---
 
