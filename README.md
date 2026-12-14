@@ -105,10 +105,10 @@ The report consists of one centralized navigation hub and eight dedicated analyt
 | Page # | Module Name | Theme | Primary Focus |
 |---|---|---|---|
 | **0** | **Banking Analytics Hub** | Centralized Hub | Interactive landing page with eight navigation cards. |
-| **1** | **Transactions Performance Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
-| **2** | **Annual Transactions Trends** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
-| **3** | **Quarterly Transactions Trends** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
-| **4** | **Monthly Transactions Trends** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
+| **1** | **Transaction Performance Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
+| **2** | **Annual Transaction Trends** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
+| **3** | **Quarterly Transaction Trends** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
+| **4** | **Monthly Transaction Trends** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
 | **5** | **Client Transaction Rankings** | Navy & Cyan | Ranking the 10 highest-value and lowest-value clients. |
 | **6** | **Geographic Transaction Analysis** | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
 | **7** | **Merchant Performance Analysis** | Slate Indigo | Merchant-level transaction rankings, counts, and lookups. |
@@ -189,7 +189,7 @@ Evaluates annual transaction trends and compares deposits and withdrawals from 2
 - Year-to-Date (YTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/2. Annual Transaction Trends.jpg" alt="2. Annual Transaction Trends" width="100%" />
+  <img src="./Screenshots/2. Annual Transaction Trends.jpg" alt="Annual Transaction Trends" width="100%" />
 </p>
 
 ---
@@ -206,7 +206,7 @@ Examines quarterly deposit and withdrawal volumes, identifying seasonal transact
 - Quarter-to-Date (QTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/3. Quarterly Transaction Trends" alt="Quarterly Transactions Trends" width="100%" />
+  <img src="./Screenshots/3. Quarterly Transaction Trends.jpg" alt="Quarterly Transaction Trends" width="100%" />
 </p>
 
 ---
@@ -223,7 +223,7 @@ Provides a January–December breakdown of deposits, withdrawals, and monthly tr
 - Month-to-Date (MTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/4. Monthly Transaction Trends.jpg" alt="Monthly Transactions Trends" width="100%" />
+  <img src="./Screenshots/4. Monthly Transaction Trends.jpg" alt="Monthly Transaction Trends" width="100%" />
 </p>
 
 ---
@@ -322,6 +322,18 @@ The project explores several banking and financial analytical dimensions.
 
 The Power BI data model incorporates transaction-level records, supporting dimension tables, pre-aggregated analytical tables, and a centralized measures table.
 
+### Data Model Diagram
+
+The following diagram illustrates the Power BI data model, including the fact table, dimension tables, relationships, and supporting analytical tables.
+
+<p align="center">
+  <img
+    src="./Screenshots/Data Model.jpg"
+    alt="Bank Transaction Analysis Power BI Data Model Architecture"
+    width="100%"
+  />
+</p>
+
 ### Data Model Tables
 
 | Table Name | Table Role | Purpose |
@@ -395,22 +407,34 @@ total_transaction = COUNT(fact_transactions_data[id])
 **3. Previous Year Amount**
 
 ```dax
-PreviuosYearTotalAmount = CALCULATE([total_amount], PREVIOUSYEAR('dim_Date'[Date]))
+PreviousYearTotalAmount =
+CALCULATE(
+    [total_amount],
+    PREVIOUSYEAR('dim_Date'[Date])
+)
 ```
 
 **4. YoY Growth %**
 
 ```dax
-total_amount_YoY% = DIVIDE([total_amount]-[PreviuosYearTotalAmount], [PreviuosYearTotalAmount])
+total_amount_YoY% =
+DIVIDE(
+    [total_amount] - [PreviousYearTotalAmount],
+    [PreviousYearTotalAmount]
+)
 ```
 
 **5. Year-to-Date Amount**
 
 ```dax
-total_amount_YTD = 
+total_amount_YTD =
 IF(
-    HASONEVALUE('dim_Date'[Year]) && HASONEVALUE('dim_Date'[DayMonth]), 
-    TOTALYTD([total_amount],'dim_Date'[Date]),
+    HASONEVALUE('dim_Date'[Year]) &&
+    HASONEVALUE('dim_Date'[DayMonth]),
+    TOTALYTD(
+        [total_amount],
+        'dim_Date'[Date]
+    ),
     BLANK()
 )
 ```
@@ -519,11 +543,11 @@ Special thanks to **Qafza** for supporting the event and providing an opportunit
 
 **Bank Transaction Analysis** demonstrates the application of Microsoft Power BI to large-scale synthetic banking transaction data through an interactive, multi-page Business Intelligence reporting solution.
 
-By combining transaction analysis, customer demographics, payment preferences, merchant performance, financial trends, and DAX time intelligence, the project provides a structured approach to exploring historical banking activity and supporting data-driven business analysis.
+By combining transaction analysis, customer demographics, payment preferences, merchant performance, financial trends, data modeling, and DAX time intelligence, the project provides a structured approach to exploring historical banking activity and supporting data-driven business analysis.
 
 **Project Focus:**
 
-Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analysis | Data Visualization | Business Intelligence | Power BI | DAX
+Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analysis | Data Modeling | Data Visualization | Business Intelligence | Power BI | DAX
 
 ---
 
