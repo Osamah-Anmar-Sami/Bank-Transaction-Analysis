@@ -1,309 +1,544 @@
 # 🏦 Bank Transaction Analysis | Power BI
 
-\<p align="center">   \<img     src="./Screenshots/Dashboard-Cover.jpg"     alt="Bank Transaction Analysis Power BI Dashboard"     width="100%"   /> \</p>
+<p align="center">
+  <img
+    src="./Screenshots/Dashboard-Cover.jpg"
+    alt="Bank Transaction Analysis Power BI Dashboard"
+    width="100%"
+  />
+</p>
 
 ## 📌 About the Project
 
-This project focuses on **Bank Transaction Analysis and Financial Analytics** using Power BI. It explores transaction patterns, customer demographics, payment preferences, merchant performance, and geographic transaction activity through an interactive dashboard.
+**Bank Transaction Analysis** is an interactive Business Intelligence project developed using **Microsoft Power BI**, exploring 13.31 million financial transactions with a total recorded transaction value of **$571.84 million**, covering **1,219 unique clients** over the period **2010–2019**.
 
-The project was presented at the **DataDrip Hackathon**, sponsored by **Qafza**, providing an opportunity to apply Power BI skills and transform transactional data into meaningful analytical insights.
+The project was developed and presented as part of my participation in the **DataDrip Hackathon**, sponsored by [**Qafza | قفزة**](https://www.linkedin.com/company/qafzafortech/). This experience provided an opportunity to challenge my analytical and visualization skills, transform large-scale transactional data into meaningful insights, and develop an interactive banking analytics solution.
 
-The dashboard consists of **9 pages**: one centralized navigation hub and eight analytical modules covering financial performance, time-based analysis, customer behavior, and merchant activity.
+The report features a centralized **Banking Analytics Hub** with eight analytical modules, covering transaction behavior, customer demographics, card and payment preferences, financial trends, client activity, and merchant performance.
 
-> **Dataset Disclaimer:** The dataset used in this project is synthetic. It does not represent real banking transactions, actual customers, or real financial activity. All findings and figures should therefore be interpreted as analysis of simulated data.
+🔗 [**View Live Interactive Power BI Dashboard**](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)
 
-## 📊 Project Overview
+🔗 [**Original Dataset – Kaggle**](https://www.kaggle.com/datasets/computingvictor/transactions-fraud-datasets)
 
-| Metric                  |           Value |
-| ----------------------- | --------------: |
-| Total Transactions      |   13.31 Million |
-| Total Transaction Value | $571.84 Million |
-| Unique Clients          |           1,219 |
-| Analysis Period         |       2010–2019 |
-| Currency                |             USD |
-| Dashboard Pages         |               9 |
-| Analytical Modules      |               8 |
+---
 
-## 🔗 Dashboard & Dataset
+## 🎯 Project Objectives
 
-- **Power BI Dashboard:** [View Interactive Dashboard](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde\&pbi_source=linkShare)
-- **Dataset Source:** [Financial Transactions Dataset: Analytics – Kaggle](https://www.kaggle.com/datasets/computingvictor/transactions-fraud-datasets)
+1. Analyze historical banking transaction activity across multiple years.
+2. Understand customer demographics and transaction behavior.
+3. Evaluate card usage and payment method preferences.
+4. Compare deposits and withdrawals across different time periods.
+5. Examine yearly, quarterly, and monthly transaction patterns.
+6. Identify clients with the highest and lowest transaction values.
+7. Analyze transaction distribution across merchant cities.
+8. Evaluate merchant-level and client-level transaction activity.
+9. Examine transaction frequency and transaction value patterns.
+10. Develop an interactive and organized Power BI reporting experience.
 
-## 📑 Dashboard Pages
+---
 
-### 0. Banking Analytics Hub
+## 📊 Key Metrics at a Glance
 
-A centralized navigation page that provides access to all analytical modules through interactive navigation cards and custom icons.
+| Metric | Value |
+|---|---:|
+| Total Transaction Amount | $571.84M |
+| Total Transactions | 13.31M |
+| Unique Clients | 1,219 |
+| Analysis Period | 2010–2019 |
+| Report Pages | 9 |
+| Analytical Modules | 8 |
+| BI Platform | Microsoft Power BI |
 
-### 1. Transactions Overview
+---
 
-Provides a high-level overview of transaction activity, including:
+## 📁 Dataset Information
 
-- Total transaction value and transaction count.
-- Hourly deposits and withdrawals.
-- Transaction distribution by gender and age group.
-- Income group analysis.
-- Card type and card brand distribution.
-- Payment method breakdown.
+This project uses the **Financial Transactions Dataset: Analytics**, published by ComputingVictor on Kaggle.
 
-**Key Insights:**
+🔗 [**View Original Dataset on Kaggle**](https://www.kaggle.com/datasets/computingvictor/transactions-fraud-datasets)
 
-| Category         | Transaction Value |
-| ---------------- | ----------------: |
-| Female           |             $293M |
-| Male             |             $279M |
-| Debit Cards      |             $326M |
-| Credit Cards     |             $226M |
-| Debit (Prepaid)  |              $20M |
-| Mastercard       |             $288M |
-| Visa             |             $219M |
-| American Express |              $47M |
-| Discover         |              $18M |
-| Swipe            |             $287M |
-| Chip             |             $195M |
-| Online           |              $89M |
+The dataset contains synthetic financial transaction records designed to simulate consumer banking and card payment activity. It provides transaction-level information, customer demographics, card attributes, merchant categories, and fraud labels.
 
-**Age Group Analysis:**
+### Dataset Overview
 
-| Age Group | Transaction Value |
-| --------- | ----------------: |
-| 45–54     |             $153M |
-| 35–44     |             $115M |
-| 55–64     |             $111M |
+| Attribute | Description |
+|---|---|
+| Dataset Name | Financial Transactions Dataset: Analytics |
+| Publisher | ComputingVictor |
+| Source | Kaggle |
+| Dataset Type | Synthetic Data |
+| Domain | Banking & Financial Transactions |
+| Data Granularity | Transaction-Level |
+| Transactions Analyzed | 13.31 Million |
+| Unique Clients Analyzed | 1,219 |
+| Analysis Period | 2010–2019 |
+| Transaction Currency | USD |
 
-**Income Group Analysis:**
+### Original Dataset Files
 
-| Income Group | Transaction Value |
-| ------------ | ----------------: |
-| $20K–$40K    |             $212M |
-| $41K–$60K    |             $189M |
+| File Name | Description |
+|---|---|
+| `transactions_data.csv` | Transaction records, amounts, timestamps, merchant information, and payment methods. |
+| `cards_data.csv` | Card attributes, brands, types, and credit information. |
+| `users_data.csv` | Customer demographics and financial attributes. |
+| `mcc_codes.json` | Merchant Category Code descriptions. |
+| `train_fraud_labels.json` | Fraud classification labels associated with transactions. |
 
-### 2. Yearly Transactions Analysis
+### Dataset Characteristics
 
-Analyzes transaction activity across years to identify annual trends and changes.
+- Synthetic financial transaction records.
+- Historical transaction activity across multiple years.
+- Customer demographic and financial attributes.
+- Debit and credit card information.
+- Merchant and payment method attributes.
+- Fraud classification labels available in the original dataset.
 
-- Yearly transaction value.
-- Yearly transaction count.
-- Annual transaction trends.
-- Year-over-Year (YoY) comparisons.
+### Data Authenticity Disclaimer
 
-### 3. Quarterly Transactions Analysis
+The original dataset contains synthetic records and does not represent actual banking transactions or real customer financial activity.
 
-Examines quarterly transaction activity and changes throughout the year.
+It is used in this project for educational purposes, analytical exploration, and demonstrating Business Intelligence and Power BI reporting capabilities.
 
-- Quarterly transaction value.
-- Quarterly transaction count.
-- Quarter-over-Quarter (QoQ) comparisons.
-- Quarterly performance trends.
+---
 
-### 4. Monthly Transactions Analysis
+## 🗺️ Dashboard Navigation Quick Reference
 
-Provides a monthly view of transaction activity and monthly performance patterns.
+The report consists of one centralized navigation hub and eight dedicated analytical modules.
 
-- Monthly transaction value.
-- Monthly transaction count.
-- Month-over-Month (MoM) comparisons.
-- Monthly transaction trends.
+| Page # | Module Name | Theme | Primary Focus |
+|---|---|---|---|
+| **0** | **Banking Analytics Hub** | Centralized Hub | Interactive landing page with eight navigation cards. |
+| **1** | **Transactions Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
+| **2** | **Yearly Transactions Analysis** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
+| **3** | **Quarterly Transactions Analysis** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
+| **4** | **Monthly Transactions Analysis** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
+| **5** | **Top & Bottom Clients by Transaction Value** | Navy & Cyan | Ranking the 10 highest-value and lowest-value clients. |
+| **6** | **Merchant City Transaction Analysis** | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
+| **7** | **Merchant Transaction Analysis** | Slate Indigo | Merchant-level transaction rankings, counts, and lookups. |
+| **8** | **Client Transaction Analysis** | Deep Maroon | Individual client transaction summaries, values, and frequency. |
 
-### 5. Top & Bottom Clients by Transaction Value
+---
 
-Identifies clients with the highest and lowest recorded transaction values.
+# 🖼️ Report Walkthrough & Previews
 
-- Top-performing clients by transaction value.
-- Bottom-performing clients by transaction value.
-- Client transaction ranking.
-- Comparison of client transaction activity.
+## 🏠 0. Banking Analytics Hub
 
-**Top Clients:**
+A centralized landing page providing access to all eight analytical modules through custom navigation cards, icons, and interactive page navigation.
 
-| Client ID | Transaction Value |
-| --------- | ----------------: |
-| 96        |            $2.45M |
-| 1686      |            $2.17M |
-| 1340      |            $2.04M |
-| 840       |            $1.96M |
-| 464       |            $1.88M |
+<p align="center">
+  <img src="./Screenshots/0. Banking Analytics Hub.jpg" alt="Banking Analytics Hub" width="100%" />
+</p>
 
-**Additional Findings:**
+---
 
-- Highest transaction value: Client 96 — $2.45M.
-- Lowest transaction value: Client 1289 — $26.61K.
+## 📈 1. Transactions Overview
 
-### 6. Merchant City Transaction Analysis
+Provides an overview of transaction behavior, financial activity, customer demographics, and payment preferences.
 
-Analyzes transaction activity across merchant cities to understand geographic distribution.
+### Core KPIs
 
-- Transaction value by merchant city.
-- Transaction count by merchant city.
-- Geographic comparison of merchant activity.
-- Identification of cities with the highest transaction activity.
+- Total Transaction Amount: **$571.84M**
+- Total Transactions: **13.31M**
+- Unique Clients: **1,219**
 
-**Top Merchant Cities:**
+### Hourly Transaction Analysis
 
-| Merchant City | Transaction Value | Transactions |
-| ------------- | ----------------: | -----------: |
-| Houston       |            $6.62M |       146.9K |
-| Miami         |            $3.55M |        87.4K |
-| Louisville    |            $3.20M |        66.1K |
-| San Francisco |            $3.18M |        47.5K |
-| Atlanta       |            $3.13M |        54.3K |
+- Analyzes hourly deposits and withdrawals across the 24-hour cycle.
+- Identifies peak transaction periods.
+- Compares transaction activity throughout the day.
 
-### 7. Merchant Transaction Analysis
+### Customer Demographics
 
-Examines transaction activity by merchant to identify merchants with the highest recorded transaction values and volumes.
+| Dimension | Segment | Transaction Amount |
+|---|---|---:|
+| Gender | Female | $293M |
+| Gender | Male | $279M |
+| Age Group | 45–54 | $153M |
+| Age Group | 35–44 | $115M |
+| Age Group | 55–64 | $111M |
+| Income | $20,000–$40,000 | $212M |
+| Income | $41,000–$60,000 | $189M |
 
-- Transaction value by merchant.
-- Transaction count by merchant.
-- Merchant ranking.
-- Comparison of merchant activity.
+### Card & Payment Analysis
 
-**Key Finding:**
+| Dimension | Category | Transaction Amount |
+|---|---|---:|
+| Card Type | Debit | $326M |
+| Card Type | Credit | $226M |
+| Card Type | Debit (Prepaid) | $20M |
+| Card Brand | Mastercard | $288M |
+| Card Brand | Visa | $219M |
+| Card Brand | Amex | $47M |
+| Card Brand | Discover | $18M |
+| Payment Method | Swipe | $287M |
+| Payment Method | Chip | $195M |
+| Payment Method | Online | $89M |
 
-- Top merchant: Merchant ID 27092.
-- Recorded transaction value: approximately $53M.
-- Transaction count: approximately 589K.
+<p align="center">
+  <img src="./Screenshots/1. Transactions Overview.jpg" alt="Transactions Overview" width="100%" />
+</p>
 
-### 8. Client Transaction Analysis
+---
 
-Provides a more detailed view of client-level transaction activity.
+## 📅 2. Yearly Transactions Analysis
 
-- Transaction value by client.
-- Transaction count by client.
-- Client-level transaction comparisons.
-- Interactive client analysis.
+Evaluates annual transaction trends and compares deposits and withdrawals from 2010 to 2019.
 
-## 🎯 Analytical Scope
+### Key Metrics
 
-The project covers the following analytical areas:
+- Total Transaction Amount.
+- Previous Year Total Amount.
+- Year-over-Year (YoY) Growth %.
+- Year-to-Date (YTD) Amount.
 
-| Analytical Area               | Description                                                 |
-| ----------------------------- | ----------------------------------------------------------- |
-| Transaction Analysis          | Overall transaction value, count, and activity patterns.    |
-| Deposit & Withdrawal Analysis | Analysis of deposit and withdrawal activity.                |
-| Customer Demographics         | Transaction distribution by gender, age, and income.        |
-| Card & Payment Analysis       | Comparison of card types, card brands, and payment methods. |
-| Financial Time Intelligence   | Yearly, quarterly, and monthly transaction trends.          |
-| Client Analysis               | Client rankings and transaction behavior.                   |
-| Merchant Analysis             | Merchant transaction value and volume.                      |
-| Geographic Analysis           | Transaction distribution across merchant cities.            |
-
-## 🗂️ Data Model
-
-The Power BI model uses fact, dimension, summary, and measures tables.
-
-| Table Name          | Table Type      | Purpose                                             |
-| ------------------- | --------------- | --------------------------------------------------- |
-| `transactions_data` | Fact Table      | Stores transaction-level records.                   |
-| `cards_data`        | Dimension Table | Contains card-related information.                  |
-| `users_data`        | Dimension Table | Contains client-related information.                |
-| `Date`              | Date Dimension  | Supports time-based analysis and time intelligence. |
-| `city_summary`      | Summary Table   | Summarizes transaction activity by city.            |
-| `client_summary`    | Summary Table   | Summarizes transaction activity by client.          |
-| `merchant_summary`  | Summary Table   | Summarizes transaction activity by merchant.        |
-| `online_summary`    | Summary Table   | Supports online transaction analysis.               |
-| `_measures`         | Measures Table  | Organizes DAX measures.                             |
-
-## 🧮 DAX & Time Intelligence
-
-DAX was used to create measures and calculations for financial and transactional analysis.
-
-**Core Measures:**
-
-- Total Transaction Amount
-- Transaction Count
-- Total Deposits
-- Total Withdrawals
-
-**Time Intelligence:**
-
-- Year-over-Year (YoY) Growth
-- Quarter-over-Quarter (QoQ) Growth
-- Month-over-Month (MoM) Growth
-- Year-to-Date (YTD)
-- Quarter-to-Date (QTD)
-- Month-to-Date (MTD)
-- Previous Period Comparisons
-
-**Ranking & Analysis:**
-
-- Top N Clients
-- Bottom N Clients
-- Client Ranking
-- Merchant Ranking
-- City Ranking
-
-## ⚙️ Dashboard Features & Interactivity
-
-The dashboard includes interactive features designed to improve navigation and data exploration.
-
-- Centralized navigation hub.
-- Eight navigation cards with custom icons.
-- Button-driven page navigation.
-- Year and Month slicers.
-- Quarter and Date slicers.
-- Interactive charts and tables.
-- Cross-filtering between visuals.
-- Custom report tooltips.
-- KPI cards.
-- Interactive client and merchant rankings.
-
-## 🛠️ Tools & Technologies
-
-| Tool             | Purpose                                                  |
-| ---------------- | -------------------------------------------------------- |
-| Power BI Desktop | Dashboard development and data visualization.            |
-| Power Query      | Data transformation within Power BI.                     |
-| DAX              | Measures, calculations, rankings, and time intelligence. |
-| Data Modeling    | Fact, dimension, and summary table organization.         |
-| Kaggle           | Dataset source.                                          |
-
-## 📁 Dataset Structure
-
-The original dataset includes the following files:
-
-- `transactions_data.csv`
-- `cards_data.csv`
-- `users_data.csv`
-- `mcc_codes.json`
-- `train_fraud_labels.json`
-
-The dataset is provided by ComputingVictor on Kaggle.
-
-## 📂 Repository Structure
-
-```text
-Bank-Transaction-Analysis/
-│
-├── README.md
-│
-├── Screenshots/
-│   ├── Dashboard-Cover.jpg
-│   ├── 0. Banking Analytics Hub.jpg
-│   ├── 1. Transactions Overview.jpg
-│   ├── 2. Yearly Transactions Analysis.jpg
-│   ├── 3. Quarterly Transactions Analysis.jpg
-│   ├── 4. Monthly Transactions Analysis.jpg
-│   ├── 5. Top & Bottom Clients by Transaction Value.jpg
-│   ├── 6. Merchant City Transaction Analysis.jpg
-│   ├── 7. Merchant Transaction Analysis.jpg
-│   └── 8. Client Transaction Analysis.jpg
-│
-└── Bank-Transaction-Analysis.pbix
+<p align="center">
+  <img src="./Screenshots/2. Yearly Transactions Analysis.jpg" alt="Yearly Transactions Analysis" width="100%" />
+</p>
+
+---
+
+## 🗓️ 3. Quarterly Transactions Analysis
+
+Examines quarterly deposit and withdrawal volumes, identifying seasonal transaction patterns across Q1, Q2, Q3, and Q4.
+
+### Key Metrics
+
+- Quarterly Total Amount.
+- Previous Quarter Total Amount.
+- Quarter-over-Quarter (QoQ) Growth %.
+- Quarter-to-Date (QTD) Amount.
+
+<p align="center">
+  <img src="./Screenshots/3. Quarterly Transactions Analysis.jpg" alt="Quarterly Transactions Analysis" width="100%" />
+</p>
+
+---
+
+## 📆 4. Monthly Transactions Analysis
+
+Provides a January–December breakdown of deposits, withdrawals, and monthly transaction trends.
+
+### Key Metrics
+
+- Monthly Total Amount.
+- Previous Month Total Amount.
+- Month-over-Month (MoM) Growth %.
+- Month-to-Date (MTD) Amount.
+
+<p align="center">
+  <img src="./Screenshots/4. Monthly Transactions Analysis.jpg" alt="Monthly Transactions Analysis" width="100%" />
+</p>
+
+---
+
+## 🏆 5. Top & Bottom Clients by Transaction Value
+
+Identifies clients with the highest and lowest transaction values using ranked tables and horizontal bar charts.
+
+| Ranking Tier | Highlight | Client ID | Total Amount |
+|---|---|---:|---:|
+| Top 10 Clients | Highest-ranking client | 96 | $2.45M |
+| Bottom 10 Clients | Lowest-ranking client | 1289 | $26.61K |
+
+<p align="center">
+  <img src="./Screenshots/5. Top & Bottom Clients by Transaction Value.jpg" alt="Top and Bottom Clients by Transaction Value" width="100%" />
+</p>
+
+---
+
+## 📍 6. Merchant City Transaction Analysis
+
+Analyzes transaction amounts and transaction counts across merchant cities using interactive tables and comparative bar charts.
+
+| Merchant City | Total Amount | Transactions |
+|---|---:|---:|
+| Houston | $6.62M | 146.9K |
+| Miami | $3.55M | 87.4K |
+| Louisville | $3.20M | 66.1K |
+| San Francisco | $3.18M | 47.5K |
+| Atlanta | $3.13M | 54.3K |
+
+Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, Dallas, and others.
+
+<p align="center">
+  <img src="./Screenshots/6. Merchant City Transaction Analysis.jpg" alt="Merchant City Transaction Analysis" width="100%" />
+</p>
+
+---
+
+## 🏪 7. Merchant Transaction Analysis
+
+Provides detailed merchant-level transaction analysis, including performance rankings, transaction volumes, transaction counts, horizontal bar charts, and interactive lookup tables.
+
+### Key Metrics
+
+| Metric | Value |
+|---|---:|
+| Top Merchant ID | 27092 |
+| Total Transaction Amount | Approximately $53M |
+| Number of Transactions | Approximately 589K |
+
+<p align="center">
+  <img src="./Screenshots/7. Merchant Transaction Analysis.jpg" alt="Merchant Transaction Analysis" width="100%" />
+</p>
+
+---
+
+## 👥 8. Client Transaction Analysis
+
+Provides detailed client-level transaction summaries, comparing transaction values and frequency through interactive lookup tables and horizontal bar charts.
+
+### Top 5 Clients by Transaction Value
+
+| Rank | Client ID | Total Amount |
+|---:|---:|---:|
+| 1 | 96 | $2.45M |
+| 2 | 1686 | $2.17M |
+| 3 | 1340 | $2.04M |
+| 4 | 840 | $1.96M |
+| 5 | 464 | $1.88M |
+
+<p align="center">
+  <img src="./Screenshots/8. Client Transaction Analysis.jpg" alt="Client Transaction Analysis" width="100%" />
+</p>
+
+---
+
+# 💡 Key Analytical Areas
+
+The project explores several banking and financial analytical dimensions.
+
+| Analytical Area | Business Questions |
+|---|---|
+| Transaction Behavior | When do customers perform the most transactions? |
+| Financial Activity | How do deposits and withdrawals change over time? |
+| Customer Demographics | Which age and income groups account for the largest transaction values? |
+| Payment Preferences | Which card types, brands, and payment methods are most frequently used? |
+| Client Analysis | Which clients have the highest transaction values and activity? |
+| Merchant Analysis | Which merchants account for the largest transaction volumes? |
+| Geographic Analysis | How is transaction activity distributed across merchant cities? |
+| Time Intelligence | How do transaction values change across yearly, quarterly, and monthly periods? |
+
+---
+
+# 🏗️ Data Model Architecture
+
+The Power BI data model incorporates transaction-level records, supporting dimension tables, pre-aggregated analytical tables, and a centralized measures table.
+
+### Data Model Tables
+
+| Table Name | Table Role | Purpose |
+|---|---|---|
+| `transactions_data` | Fact Table | Core transaction-level records. |
+| `cards_data` | Dimension Table | Card types, brands, and card attributes. |
+| `users_data` | Dimension Table | Client demographics, including gender, age, and income. |
+| `Date` | Date Dimension | Calendar attributes and time intelligence. |
+| `city_summary` | Summary Table | Pre-aggregated city-level transaction metrics. |
+| `client_summary` | Summary Table | Pre-aggregated client-level transaction metrics. |
+| `merchant_summary` | Summary Table | Pre-aggregated merchant-level transaction metrics. |
+| `online_summary` | Summary Table | Pre-aggregated online transaction metrics. |
+| `_measures` | Measures Table | Centralized DAX calculations. |
+
+### Main Data Model Components
+
+- Transaction Fact Table.
+- Customer and Card Dimension Tables.
+- Date Dimension Table.
+- Pre-aggregated Analytical Tables.
+- Centralized DAX Measures Table.
+
+---
+
+# 🧮 DAX Measures & Time Intelligence
+
+The project uses custom DAX measures to calculate transaction values, transaction counts, financial activity, period comparisons, and time-based performance metrics.
+
+### Core DAX Measures
+
+| Measure | Purpose |
+|---|---|
+| Total Transaction Amount | Calculates the total recorded transaction value. |
+| Transaction Count | Counts transaction records. |
+| Total Deposits | Calculates total deposit amounts. |
+| Total Withdrawals | Calculates total withdrawal amounts. |
+| Previous Year Amount | Retrieves the previous year's transaction amount. |
+| Previous Quarter Amount | Retrieves the previous quarter's transaction amount. |
+| Previous Month Amount | Retrieves the previous month's transaction amount. |
+| YoY Growth % | Measures annual transaction growth. |
+| QoQ Growth % | Measures quarterly transaction growth. |
+| MoM Growth % | Measures monthly transaction growth. |
+| YTD Amount | Calculates year-to-date transaction amounts. |
+| QTD Amount | Calculates quarter-to-date transaction amounts. |
+| MTD Amount | Calculates month-to-date transaction amounts. |
+| Top N Clients | Ranks clients by transaction value. |
+| Bottom N Clients | Identifies clients with the lowest transaction values. |
+
+### Time Intelligence Framework
+
+| Analysis Granularity | Comparison | Growth Metric | Period-to-Date |
+|---|---|---|---|
+| Yearly | Year vs. Previous Year | YoY Growth % | YTD |
+| Quarterly | Quarter vs. Previous Quarter | QoQ Growth % | QTD |
+| Monthly | Month vs. Previous Month | MoM Growth % | MTD |
+
+### DAX Code Examples
+
+**1. Total Transaction Amount**
+
+```dax
+Total Transaction Amount =
+SUM(transactions_data[Amount])
 ```
 
-## 🏆 Hackathon Participation
+**2. Transaction Count**
 
-This project was presented at the **DataDrip Hackathon**, sponsored by [Qafza](https://www.linkedin.com/company/qafzafortech/).
+```dax
+Transaction Count =
+COUNTROWS(transactions_data)
+```
 
-The experience provided an opportunity to challenge my analytical skills, develop an interactive Power BI dashboard, and communicate insights through data visualization.
+**3. Previous Year Amount**
 
-## ⚠️ Limitations & Disclaimer
+```dax
+Previous Year Amount =
+CALCULATE(
+    [Total Transaction Amount],
+    SAMEPERIODLASTYEAR('Date'[Date])
+)
+```
 
-- The dataset is synthetic and does not represent real banking activity.
-- Transaction values and customer information are simulated.
-- The findings describe patterns within the provided dataset only.
-- The results should not be interpreted as evidence of actual customer behavior or real financial performance.
+**4. YoY Growth %**
 
+```dax
+YoY Growth % =
+DIVIDE(
+    [Total Transaction Amount] -
+    [Previous Year Amount],
+    [Previous Year Amount]
+)
+```
 
-**Data Analytics Portfolio Project**
+**5. Year-to-Date Amount**
 
+```dax
+YTD Amount =
+TOTALYTD(
+    [Total Transaction Amount],
+    'Date'[Date]
+)
+```
+
+*Note: These are representative DAX examples. Actual measure definitions and column names should match the Power BI data model.*
+
+---
+
+# 🎨 Dashboard Features & UI/UX
+
+### Centralized Navigation Hub
+
+- Dedicated Banking Analytics Hub.
+- Eight interactive navigation cards.
+- Custom icons and visual navigation elements.
+- Button-driven report page navigation.
+
+### Interactive Reporting
+
+- Year and Month slicers.
+- Quarter and Date slicers on relevant pages.
+- Cross-visual filtering.
+- Interactive tables and rankings.
+- Custom report tooltips.
+- KPI summary cards.
+- Dynamic analytical views.
+- Consistent visual themes across report pages.
+
+### Dashboard Design
+
+- Dedicated color theme for each analytical module.
+- Consistent layout and visual hierarchy.
+- Organized KPI presentation.
+- Interactive navigation and filtering.
+- Clear separation of analytical topics.
+
+---
+
+# 🛠️ Tools & Technologies
+
+### Business Intelligence & Visualization
+
+- Microsoft Power BI Desktop.
+- Interactive Dashboard Development.
+- Data Visualization.
+- Report Navigation & UX Design.
+- Interactive Slicers.
+- Cross-Filtering.
+- Custom Tooltips.
+
+### Data Modeling
+
+- Fact and Dimension Tables.
+- Date Dimension.
+- Analytical Summary Tables.
+- Data Relationships.
+- Centralized Measures Table.
+
+### DAX & Analytics
+
+- Custom DAX Measures.
+- Financial Transaction Analysis.
+- Time Intelligence.
+- YoY, QoQ, and MoM Analysis.
+- YTD, QTD, and MTD Calculations.
+- Client Ranking Analysis.
+- Transaction Frequency Analysis.
+
+---
+
+# ⚠️ Limitations & Assumptions
+
+- The dataset is synthetic and does not represent actual banking customers or financial transactions.
+- The analysis covers the historical period from 2010 to 2019.
+- Analytical findings demonstrate patterns within the generated dataset and should not be interpreted as actual real-world banking behavior.
+- Transaction values represent recorded transaction amounts, not bank revenue or profit.
+- Deposits and withdrawals represent transaction activity, not necessarily changes in overall bank profitability.
+- Customer and merchant rankings are based on recorded transaction values, not a comprehensive assessment of their business performance.
+- Customer retention, lifetime value, and profitability require additional validated data and appropriate analytical definitions.
+- Fraud labels are available in the original dataset, but this project focuses on transaction and banking analytics rather than developing a fraud detection model.
+- Findings should not be used for real-world banking, credit, or financial risk decisions without independent validation.
+
+---
+
+# 🏆 Hackathon Participation & Acknowledgment
+
+Proud to have participated in the **DataDrip Hackathon**, sponsored by [**Qafza | قفزة**](https://www.linkedin.com/company/qafzafortech/).
+
+The experience provided an opportunity to challenge my Power BI and data analytics skills, explore financial transaction data, and transform analytical findings into an interactive reporting solution.
+
+Special thanks to **Qafza** for supporting the event and providing an opportunity to learn, build, and showcase analytical skills.
+
+---
+
+# 🚀 How to Use
+
+1. Clone this repository or download the `.pbix` file.
+2. Open the Power BI file using Microsoft Power BI Desktop.
+3. Start from the **Banking Analytics Hub**.
+4. Select any of the eight navigation cards to access the corresponding analytical module.
+5. Use the available Year, Month, Quarter, and Date slicers to explore transaction activity.
+6. Interact with charts, tables, and visual elements to investigate customer, merchant, and financial transaction patterns.
+
+---
+
+# 📌 Project Summary
+
+**Bank Transaction Analysis** demonstrates the application of Microsoft Power BI to large-scale synthetic banking transaction data through an interactive, multi-page Business Intelligence reporting solution.
+
+By combining transaction analysis, customer demographics, payment preferences, merchant performance, financial trends, and DAX time intelligence, the project provides a structured approach to exploring historical banking activity and supporting data-driven business analysis.
+
+**Project Focus:**
+
+Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analysis | Data Visualization | Business Intelligence | Power BI | DAX
+
+---
+
+**Developed and presented as part of the DataDrip Hackathon, sponsored by Qafza.**
