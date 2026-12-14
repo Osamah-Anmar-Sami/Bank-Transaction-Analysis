@@ -35,7 +35,7 @@ A centralized landing page providing access to all eight analytical modules.
 - Button-driven page navigation.
 - Consistent navigation experience across the report.
 
-![Banking Analytics Hub](./images/0.%20Banking%20Analytics%20Hub.jpg)
+![0. Banking Analytics Hub](./images/0.%20Banking%20Analytics%20Hub.jpg)
 
 ### 📈 1. Transactions Overview
 
@@ -78,7 +78,7 @@ Provides an overview of transaction behavior, financial activity, customer demog
 - Unique Clients: 1,219.
 - Total Transactions: 13.31M.
 
-![Transactions Overview](./images/1.%20Transactions%20Overview.jpg)
+![1. Transactions Overview](./images/1.%20Transactions%20Overview.jpg)
 
 ### 📅 2. Yearly Transactions Analysis
 
@@ -100,6 +100,8 @@ Evaluates annual transaction trends and compares deposits and withdrawals throug
 - YoY Growth %.
 - YTD Amount.
 
+![2. Yearly Transactions Analysis](./images/2.%20Yearly%20Transactions%20Analysis.jpg)
+
 ### 🗓️ 3. Quarterly Transactions Analysis
 
 Examines quarterly transaction activity and seasonal financial patterns.
@@ -119,6 +121,8 @@ Examines quarterly transaction activity and seasonal financial patterns.
 - Previous Quarter Total Amount.
 - QoQ Growth %.
 - QTD Amount.
+
+![3. Quarterly Transactions Analysis](./images/3.%20Quarterly%20Transactions%20Analysis.jpg)
 
 ### 📆 4. Monthly Transactions Analysis
 
@@ -140,6 +144,8 @@ Provides a monthly breakdown of transaction activity and financial performance.
 - MoM Growth %.
 - MTD Amount.
 
+![4. Monthly Transactions Analysis](./images/4.%20QMonthlyly%20Transactions%20Analysis.jpg)
+
 ### 🏆 5. Top And Bottom Clients
 
 Identifies the highest-value and lowest-value clients based on their total transaction amounts.
@@ -155,6 +161,8 @@ Identifies the highest-value and lowest-value clients based on their total trans
 - Client ID and Total Amount.
 - Comparative tables and horizontal bar charts.
 - Lowest-ranking client: Client ID 1289 ($26.61K).
+
+![5. Top And Bottom Clients](./images/5.%20Top%20And%20Bottom%20Clients.jpg)
 
 ### 📍 6. Merchant City Transaction Analysis
 
@@ -178,6 +186,8 @@ Analyzes geographic transaction activity across merchant cities.
 
 Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, Dallas, and more.
 
+![6. Merchant City Transaction Analysis](./images/6.%20Merchant%20City%20Transaction%20Analysis.jpg)
+
 ### 🏪 7. Merchant Transaction Analysis
 
 Provides a detailed merchant-level analysis to identify high-value and high-frequency merchants.
@@ -195,6 +205,8 @@ Provides a detailed merchant-level analysis to identify high-value and high-freq
 - Number of Transactions: Approximately 589K.
 
 The report supports detailed merchant-level inspection through its interactive tables and visualizations.
+
+![7. Merchant Transaction Analysis](./images/7.%20Merchant%20Transaction%20Analysis.jpg)
 
 ### 👥 8. Client Transaction Analysis
 
@@ -218,6 +230,9 @@ Provides a detailed client-level transaction summary for individual customer per
 | 464 | $1.88M |
 
 The report also provides transaction frequency alongside total transaction amounts, allowing more detailed comparisons between individual clients.
+
+
+![8. Client Transaction Analysis](./images/8.%20Client%20Transaction%20Analysis.jpg)
 
 ---
 
