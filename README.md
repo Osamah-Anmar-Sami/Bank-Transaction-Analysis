@@ -144,7 +144,7 @@ Provides a monthly breakdown of transaction activity and financial performance.
 - MoM Growth %.
 - MTD Amount.
 
-![4. Monthly Transactions Analysis](./images/4.%20QMonthlyly%20Transactions%20Analysis.jpg)
+![4. Monthly Transactions Analysis](./images/4.%20QMonthly%20Transactions%20Analysis.jpg)
 
 ### 🏆 5. Top And Bottom Clients
 
