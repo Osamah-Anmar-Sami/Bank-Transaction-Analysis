@@ -78,7 +78,7 @@ Provides an overview of transaction behavior, financial activity, customer demog
 - Unique Clients: 1,219.
 - Total Transactions: 13.31M.
 
-![Transactions Overview](./images/1.%Transactions%20Overview.jpg)
+![Transactions Overview](./images/1. Transactions Overview.jpg)
 
 ### 📅 2. Yearly Transactions Analysis
 
