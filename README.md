@@ -35,7 +35,7 @@ A centralized landing page providing access to all eight analytical modules.
 - Button-driven page navigation.
 - Consistent navigation experience across the report.
 
-![Banking Analytics Hub](./images/0.%Banking%Analytics%Hub.jpg)
+![Banking Analytics Hub](./images/0.%20Banking%20Analytics%20Hub.jpg)
 
 ### 📈 1. Transactions Overview
 
@@ -78,7 +78,7 @@ Provides an overview of transaction behavior, financial activity, customer demog
 - Unique Clients: 1,219.
 - Total Transactions: 13.31M.
 
-![Transactions Overview](./images/1.Transactions_Overview.jpg)
+![Transactions Overview](./images/1.%20Transactions%20Overview.jpg)
 
 ### 📅 2. Yearly Transactions Analysis
 
