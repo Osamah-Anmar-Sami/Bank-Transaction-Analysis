@@ -502,7 +502,6 @@ TOTALYTD(
 - Deposits and withdrawals represent transaction activity, not necessarily changes in overall bank profitability.
 - Customer and merchant rankings are based on recorded transaction values, not a comprehensive assessment of their business performance.
 - Customer retention, lifetime value, and profitability require additional validated data and appropriate analytical definitions.
-- Fraud labels are available in the original dataset, but this project focuses on transaction and banking analytics rather than developing a fraud detection model.
 - Findings should not be used for real-world banking, credit, or financial risk decisions without independent validation.
 
 ---
