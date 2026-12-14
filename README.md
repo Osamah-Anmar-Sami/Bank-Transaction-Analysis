@@ -107,14 +107,14 @@ The report consists of one centralized navigation hub and eight dedicated analyt
 | Page # | Module Name | Theme | Primary Focus |
 |---|---|---|---|
 | **0** | **Banking Analytics Hub** | Centralized Hub | Interactive landing page with eight navigation cards. |
-| **1** | **Transactions Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
-| **2** | **Yearly Transactions Analysis** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
-| **3** | **Quarterly Transactions Analysis** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
-| **4** | **Monthly Transactions Analysis** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
-| **5** | **Top & Bottom Clients by Transaction Value** | Navy & Cyan | Ranking the 10 highest-value and lowest-value clients. |
-| **6** | **Merchant City Transaction Analysis** | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
-| **7** | **Merchant Transaction Analysis** | Slate Indigo | Merchant-level transaction rankings, counts, and lookups. |
-| **8** | **Client Transaction Analysis** | Deep Maroon | Individual client transaction summaries, values, and frequency. |
+| **1** | **Transactions Performance Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
+| **2** | **Annual Transactions Trends** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
+| **3** | **Quarterly Transactions Trends** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
+| **4** | **Monthly Transactions Trends** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
+| **5** | **Client Transaction Rankings** | Navy & Cyan | Ranking the 10 highest-value and lowest-value clients. |
+| **6** | **Geographic Transaction Analysis** | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
+| **7** | **Merchant Performance Analysis** | Slate Indigo | Merchant-level transaction rankings, counts, and lookups. |
+| **8** | **Client Activity & Transaction Analysis** | Deep Maroon | Individual client transaction summaries, values, and frequency. |
 
 ---
 
@@ -130,7 +130,7 @@ A centralized landing page providing access to all eight analytical modules thro
 
 ---
 
-## 📈 1. Transactions Overview
+## 📈 1. Transaction Performance Overview
 
 Provides an overview of transaction behavior, financial activity, customer demographics, and payment preferences.
 
@@ -174,12 +174,12 @@ Provides an overview of transaction behavior, financial activity, customer demog
 | Payment Method | Online | $89M |
 
 <p align="center">
-  <img src="./Screenshots/1. Transactions Overview.jpg" alt="Transactions Overview" width="100%" />
+  <img src="./Screenshots/1. Transaction Performance Overview.jpg" alt="Transaction Performance Overview" width="100%" />
 </p>
 
 ---
 
-## 📅 2. Yearly Transactions Analysis
+## 📅 2. Annual Transaction Trends
 
 Evaluates annual transaction trends and compares deposits and withdrawals from 2010 to 2019.
 
@@ -191,12 +191,12 @@ Evaluates annual transaction trends and compares deposits and withdrawals from 2
 - Year-to-Date (YTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/2. Yearly Transactions Analysis.jpg" alt="Yearly Transactions Analysis" width="100%" />
+  <img src="./Screenshots/2. Annual Transaction Trends.jpg" alt="2. Annual Transaction Trends" width="100%" />
 </p>
 
 ---
 
-## 🗓️ 3. Quarterly Transactions Analysis
+## 🗓️ 3. Quarterly Transaction Trends
 
 Examines quarterly deposit and withdrawal volumes, identifying seasonal transaction patterns across Q1, Q2, Q3, and Q4.
 
@@ -208,12 +208,12 @@ Examines quarterly deposit and withdrawal volumes, identifying seasonal transact
 - Quarter-to-Date (QTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/3. Quarterly Transactions Analysis.jpg" alt="Quarterly Transactions Analysis" width="100%" />
+  <img src="./Screenshots/3. Quarterly Transaction Trends" alt="Quarterly Transactions Trends" width="100%" />
 </p>
 
 ---
 
-## 📆 4. Monthly Transactions Analysis
+## 📆 4. Monthly Transaction Trends
 
 Provides a January–December breakdown of deposits, withdrawals, and monthly transaction trends.
 
@@ -225,12 +225,12 @@ Provides a January–December breakdown of deposits, withdrawals, and monthly tr
 - Month-to-Date (MTD) Amount.
 
 <p align="center">
-  <img src="./Screenshots/4. Monthly Transactions Analysis.jpg" alt="Monthly Transactions Analysis" width="100%" />
+  <img src="./Screenshots/4. Monthly Transaction Trends.jpg" alt="Monthly Transactions Trends" width="100%" />
 </p>
 
 ---
 
-## 🏆 5. Top & Bottom Clients by Transaction Value
+## 🏆 5. Client Transaction Rankings
 
 Identifies clients with the highest and lowest transaction values using ranked tables and horizontal bar charts.
 
@@ -240,12 +240,12 @@ Identifies clients with the highest and lowest transaction values using ranked t
 | Bottom 10 Clients | Lowest-ranking client | 1289 | $26.61K |
 
 <p align="center">
-  <img src="./Screenshots/5. Top & Bottom Clients by Transaction Value.jpg" alt="Top and Bottom Clients by Transaction Value" width="100%" />
+  <img src="./Screenshots/5. Client Transaction Rankings.jpg" alt="Client Transaction Rankings" width="100%" />
 </p>
 
 ---
 
-## 📍 6. Merchant City Transaction Analysis
+## 📍 6. Geographic Transaction Analysis
 
 Analyzes transaction amounts and transaction counts across merchant cities using interactive tables and comparative bar charts.
 
@@ -260,12 +260,12 @@ Analyzes transaction amounts and transaction counts across merchant cities using
 Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, Dallas, and others.
 
 <p align="center">
-  <img src="./Screenshots/6. Merchant City Transaction Analysis.jpg" alt="Merchant City Transaction Analysis" width="100%" />
+  <img src="./Screenshots/6. Geographic Transaction Analysis.jpg" alt="Geographic Transaction Analysis" width="100%" />
 </p>
 
 ---
 
-## 🏪 7. Merchant Transaction Analysis
+## 🏪 7. Merchant Performance Analysis
 
 Provides detailed merchant-level transaction analysis, including performance rankings, transaction volumes, transaction counts, horizontal bar charts, and interactive lookup tables.
 
@@ -278,12 +278,12 @@ Provides detailed merchant-level transaction analysis, including performance ran
 | Number of Transactions | Approximately 589K |
 
 <p align="center">
-  <img src="./Screenshots/7. Merchant Transaction Analysis.jpg" alt="Merchant Transaction Analysis" width="100%" />
+  <img src="./Screenshots/7. Merchant Performance Analysis.jpg" alt="Merchant Performance Analysis" width="100%" />
 </p>
 
 ---
 
-## 👥 8. Client Transaction Analysis
+## 👥 8. Client Activity & Transaction Analysis
 
 Provides detailed client-level transaction summaries, comparing transaction values and frequency through interactive lookup tables and horizontal bar charts.
 
@@ -298,7 +298,7 @@ Provides detailed client-level transaction summaries, comparing transaction valu
 | 5 | 464 | $1.88M |
 
 <p align="center">
-  <img src="./Screenshots/8. Client Transaction Analysis.jpg" alt="Client Transaction Analysis" width="100%" />
+  <img src="./Screenshots/8. Client Activity & Transaction Analysis.jpg" alt="Client Activity & Transaction Analysis" width="100%" />
 </p>
 
 ---
@@ -385,45 +385,35 @@ The project uses custom DAX measures to calculate transaction values, transactio
 **1. Total Transaction Amount**
 
 ```dax
-Total Transaction Amount =
-SUM(transactions_data[Amount])
+total_amount = SUM(fact_transactions_data[amount])
 ```
 
 **2. Transaction Count**
 
 ```dax
-Transaction Count =
-COUNTROWS(transactions_data)
+total_transaction = COUNT(fact_transactions_data[id])
 ```
 
 **3. Previous Year Amount**
 
 ```dax
-Previous Year Amount =
-CALCULATE(
-    [Total Transaction Amount],
-    SAMEPERIODLASTYEAR('Date'[Date])
-)
+PreviuosYearTotalAmount = CALCULATE([total_amount], PREVIOUSYEAR('dim_Date'[Date]))
 ```
 
 **4. YoY Growth %**
 
 ```dax
-YoY Growth % =
-DIVIDE(
-    [Total Transaction Amount] -
-    [Previous Year Amount],
-    [Previous Year Amount]
-)
+total_amount_YoY% = DIVIDE([total_amount]-[PreviuosYearTotalAmount], [PreviuosYearTotalAmount])
 ```
 
 **5. Year-to-Date Amount**
 
 ```dax
-YTD Amount =
-TOTALYTD(
-    [Total Transaction Amount],
-    'Date'[Date]
+total_amount_YTD = 
+IF(
+    HASONEVALUE('dim_Date'[Year]) && HASONEVALUE('dim_Date'[DayMonth]), 
+    TOTALYTD([total_amount],'dim_Date'[Date]),
+    BLANK()
 )
 ```
 
