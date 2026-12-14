@@ -1,5 +1,7 @@
 # 🏦 Bank Transaction Analysis | Power BI
 
+[![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?logo=powerbi&logoColor=black)](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)
+
 <p align="center">
   <img
     src="./Screenshots/Dashboard-Cover.jpg"
@@ -548,5 +550,13 @@ By combining transaction analysis, customer demographics, payment preferences, m
 Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analysis | Data Modeling | Data Visualization | Business Intelligence | Power BI | DAX
 
 ---
+
+---
+
+## 🏷️ Project Tags
+
+#BankingAnalytics #BankTransactionAnalysis #PowerBI #BusinessIntelligence #DataAnalytics #FinancialAnalytics #CustomerAnalytics #TransactionAnalysis #DataVisualization #DAX #TimeIntelligence #DataModeling #FinancialTransactions #DashboardDevelopment 
+
+
 
 **Developed and presented as part of the DataDrip Hackathon, sponsored by Qafza.**
