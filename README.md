@@ -8,6 +8,26 @@ The project features a centralized **Banking Analytics Hub** with eight interact
 
 ---
 
+## 🎯 Project Objectives
+
+1. Analyze historical banking transaction activity across multiple years.
+2. Understand customer demographics and transaction behavior.
+3. Evaluate card usage and payment method preferences.
+4. Compare deposits and withdrawals across different time periods.
+5. Examine yearly, quarterly, and monthly transaction patterns.
+6. Identify top-performing and lowest-performing clients.
+7. Analyze transaction distribution across merchant cities.
+8. Evaluate merchant-level and client-level transaction performance.
+9. Develop an interactive, organized Power BI reporting experience.
+
+---
+**Dataset Size:** 13.31 Million Transactions  
+**Total Transaction Amount:** $571.84 Million  
+**Analysis Period:** 2010–2019  
+**Visualization Platform:** Microsoft Power BI  
+**Report Structure:** 9 Pages (1 Navigation Hub + 8 Analytical Modules)
+
+
 ## 📊 Key Metrics at a Glance
 
 | Metric | Value | 
@@ -174,19 +194,32 @@ Provides detailed client-level transaction summaries, volume vs. frequency compa
 ## 🛠️ Tools & Techniques Used
 
 ### Business Intelligence & Visualization
-- Power BI Desktop.
-- Interactive Dashboard Development.
-- Data Visualization.
-- Report Navigation & UX Design.
-- Custom Tooltips.
-- Interactive Slicers.
-- Cross-Filtering.
+
+* Power BI Desktop, interactive dashboard development, data visualization, report navigation & UX design, custom tooltips, interactive slicers, and cross-filtering.
 
 ### Data Modeling
-- Data Model Organization.
-- Date Table.
-- Measures Table.
-- Fact and Supporting Data Tables.
+
+| Table Name | Table Role | Purpose | 
+| ----- | ----- | ----- | 
+| `transactions_data` | Fact Table | Core transaction-level records (13.31M rows) | 
+| `cards_data` | Dimension Table | Card type, brand, and card-level attributes | 
+| `users_data` | Dimension Table | Client demographics (gender, age, income) | 
+| `Date` | Date Dimension Table | Calendar hierarchy supporting time intelligence | 
+| `city_summarize` | Summary Table | Pre-aggregated city-level performance metrics | 
+| `client_summarize` | Summary Table | Pre-aggregated client-level summaries | 
+| `merchant_summarize` | Summary Table | Pre-aggregated merchant-level summaries | 
+| `online_summarize` | Summary Table | Pre-aggregated online transaction summaries | 
+| `_measures` | Measures Table | Centralized container for custom DAX measures | 
+
+### DAX & Time Intelligence
+
+| Analysis Granularity | Core Comparison | Growth Metric | Period-to-Date Metric | Previous Period Metric | 
+| ----- | ----- | ----- | ----- | ----- | 
+| **Yearly** | Yearly Deposits vs. Withdrawals (2010–2019) | YoY Growth % | YTD Amount | Previous Year Total Amount | 
+| **Quarterly** | Quarterly Deposits vs. Withdrawals (Q1–Q4) | QoQ Growth % | QTD Amount | Previous Quarter Total Amount | 
+| **Monthly** | Monthly Deposits vs. Withdrawals (Jan–Dec) | MoM Growth % | MTD Amount | Previous Month Total Amount | 
+
+* Additional DAX measures cover **Total Transaction Amount**, **Transaction Count**, **Deposits & Withdrawals**, **Previous Period Comparisons**, and **Top N & Bottom N Client Rankings**.
 
 **Main Data Model Tables**
 - `_measures`
@@ -225,17 +258,5 @@ Provides detailed client-level transaction summaries, volume vs. frequency compa
 5. Use the available Year, Month, Quarter, and Date slicers to explore transaction activity.
 6. Interact with charts, tables, and visual elements to investigate customer, merchant, and financial performance.
 
----
 
-## 🎯 Project Objectives
-
-1. Analyze historical banking transaction activity across multiple years.
-2. Understand customer demographics and transaction behavior.
-3. Evaluate card usage and payment method preferences.
-4. Compare deposits and withdrawals across different time periods.
-5. Examine yearly, quarterly, and monthly transaction patterns.
-6. Identify top-performing and lowest-performing clients.
-7. Analyze transaction distribution across merchant cities.
-8. Evaluate merchant-level and client-level transaction performance.
-9. Develop an interactive, organized Power BI reporting experience.
 
