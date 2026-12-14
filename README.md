@@ -82,7 +82,6 @@ The dataset contains synthetic financial transaction records designed to simulat
 | `cards_data.csv` | Card attributes, brands, types, and credit information. |
 | `users_data.csv` | Customer demographics and financial attributes. |
 | `mcc_codes.json` | Merchant Category Code descriptions. |
-| `train_fraud_labels.json` | Fraud classification labels associated with transactions. |
 
 ### Dataset Characteristics
 
