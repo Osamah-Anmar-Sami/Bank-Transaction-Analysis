@@ -1,10 +1,12 @@
 # Bank Transaction Analysis | Power BI
 
-An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million bank transactions** with a combined transaction amount of **\$571.84M**, covering **1,219 unique clients** over the period **2010–2019**.
+An end-to-end interactive **Power BI** reporting suite analyzing **13.31 million bank transactions** with a combined transaction amount of **$571.84M**, covering **1,219 unique clients** over the period **2010–2019**.
 
 The project features a centralized **Banking Analytics Hub** with eight interactive analytical modules, providing insights into transaction behavior, customer demographics, card and payment preferences, financial trends, client performance, and merchant activity.
 
 🔗 **[View Live Interactive Power BI Dashboard](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)**
+
+---
 
 ## 📊 Key Metrics at a Glance
 
@@ -17,6 +19,8 @@ The project features a centralized **Banking Analytics Hub** with eight interact
 | Report Pages | 9 | 
 | Analytical Modules | 8 | 
 | BI Platform | Power BI | 
+
+---
 
 ## 🗺️ Dashboard Navigation Quick Reference
 
@@ -147,66 +151,91 @@ Provides detailed client-level transaction summaries, volume vs. frequency compa
 | 5 | 464 | \$1.88M | 
 
 ![8. Client Transaction Analysis](./Screenshots/8.%20Client%20Transaction%20Analysis.jpg)
+---
 
-## 🎨 UI/UX Design & Interactive Features
+## 🎨 UI/UX Design & Dashboard Features
 
-* **Centralized Navigation Hub:** Eight button-driven navigation cards with custom icons and consistent cross-report navigation.
+**Centralized Navigation Hub**
+- Dedicated Banking Analytics Hub.
+- Eight interactive navigation cards.
+- Custom icons and page navigation actions.
+- 
+**Interactive Reporting**
+- Year and Month slicers.
+- Quarter and Date slicers on relevant pages.
+- Cross-visual filtering.
+- Interactive tables and rankings.
+- Custom report tooltips.
+- Button-driven navigation.
+- KPI summary cards.
 
-* **Interactive Reporting:** Year, Month, Quarter, and Date slicers (where applicable), cross-visual filtering, interactive tables and rankings, custom report tooltips, and KPI summary cards.
+---
 
 ## 🛠️ Tools & Techniques Used
 
 ### Business Intelligence & Visualization
-
-* Power BI Desktop, interactive dashboard development, data visualization, report navigation & UX design, custom tooltips, interactive slicers, and cross-filtering.
+- Power BI Desktop.
+- Interactive Dashboard Development.
+- Data Visualization.
+- Report Navigation & UX Design.
+- Custom Tooltips.
+- Interactive Slicers.
+- Cross-Filtering.
 
 ### Data Modeling
+- Data Model Organization.
+- Date Table.
+- Measures Table.
+- Fact and Supporting Data Tables.
 
-| Table Name | Table Role | Purpose | 
-| ----- | ----- | ----- | 
-| `transactions_data` | Fact Table | Core transaction-level records (13.31M rows) | 
-| `cards_data` | Dimension Table | Card type, brand, and card-level attributes | 
-| `users_data` | Dimension Table | Client demographics (gender, age, income) | 
-| `Date` | Date Dimension Table | Calendar hierarchy supporting time intelligence | 
-| `city_summarize` | Summary Table | Pre-aggregated city-level performance metrics | 
-| `client_summarize` | Summary Table | Pre-aggregated client-level summaries | 
-| `merchant_summarize` | Summary Table | Pre-aggregated merchant-level summaries | 
-| `online_summarize` | Summary Table | Pre-aggregated online transaction summaries | 
-| `_measures` | Measures Table | Centralized container for custom DAX measures | 
+**Main Data Model Tables**
+- `_measures`
+- `cards_data`
+- `city_summarize`
+- `client_summarize`
+- `Date`
+- `merchant_summarize`
+- `online_summarize`
+- `transactions_data`
+- `users_data`
 
 ### DAX & Time Intelligence
 
-| Analysis Granularity | Core Comparison | Growth Metric | Period-to-Date Metric | Previous Period Metric | 
-| ----- | ----- | ----- | ----- | ----- | 
-| **Yearly** | Yearly Deposits vs. Withdrawals (2010–2019) | YoY Growth % | YTD Amount | Previous Year Total Amount | 
-| **Quarterly** | Quarterly Deposits vs. Withdrawals (Q1–Q4) | QoQ Growth % | QTD Amount | Previous Quarter Total Amount | 
-| **Monthly** | Monthly Deposits vs. Withdrawals (Jan–Dec) | MoM Growth % | MTD Amount | Previous Month Total Amount | 
+- Custom DAX Measures.
+- Total Transaction Amount.
+- Transaction Count.
+- Deposits & Withdrawals.
+- Year-over-Year (YoY) Analysis.
+- Quarter-over-Quarter (QoQ) Analysis.
+- Month-over-Month (MoM) Analysis.
+- Year-to-Date (YTD).
+- Quarter-to-Date (QTD).
+- Month-to-Date (MTD).
+- Previous Period Comparisons.
+- Top N & Bottom N Client Rankings.
 
-* Additional DAX measures cover **Total Transaction Amount**, **Transaction Count**, **Deposits & Withdrawals**, **Previous Period Comparisons**, and **Top N & Bottom N Client Rankings**.
+---
 
 ## 🚀 How to Use
 
 1. Clone this repository or download the `.pbix` file (tracked using Git LFS).
 2. Open the Power BI file using Power BI Desktop.
-3. Start from the **Banking Analytics Hub** and select any of the eight navigation cards.
-4. Use the Year, Month, Quarter, and Date slicers and interact with visuals, tooltips, and tables to explore financial, client, and merchant performance.
+3. Start from the **Banking Analytics Hub**.
+4. Select any of the eight navigation cards to access the corresponding analytical page.
+5. Use the available Year, Month, Quarter, and Date slicers to explore transaction activity.
+6. Interact with charts, tables, and visual elements to investigate customer, merchant, and financial performance.
+
+---
 
 ## 🎯 Project Objectives
 
 1. Analyze historical banking transaction activity across multiple years.
-
 2. Understand customer demographics and transaction behavior.
-
 3. Evaluate card usage and payment method preferences.
-
 4. Compare deposits and withdrawals across different time periods.
-
 5. Examine yearly, quarterly, and monthly transaction patterns.
-
 6. Identify top-performing and lowest-performing clients.
-
 7. Analyze transaction distribution across merchant cities.
-
 8. Evaluate merchant-level and client-level transaction performance.
-
 9. Develop an interactive, organized Power BI reporting experience.
+
