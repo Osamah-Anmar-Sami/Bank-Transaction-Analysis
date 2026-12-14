@@ -172,7 +172,7 @@ Analyzes geographic transaction activity across merchant cities.
 | San Francisco | $3.18M | 47.5K |
 | Atlanta | $3.13M | 54.3K |
 
-Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, and Dallas.
+Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, Dallas, and more.
 
 ### 🏪 7. Merchant Transaction Analysis
 
