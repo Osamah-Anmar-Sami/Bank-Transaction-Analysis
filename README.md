@@ -18,7 +18,7 @@ The project was developed and presented as part of my participation in the **Dat
 
 The report features a multi-tiered **Banking Analytics Hub** branching into two dedicated sub-hubs (**Transaction And Merchant Analytics** and **Client Analytics**) with **11 analytical modules** covering transaction behavior, customer demographics, card and payment preferences, time-series trends, RFM client segmentation, cohort retention analysis, geographic performance, and merchant/client lookups.
 
-🔗 [**View Live Interactive Power BI Dashboard**](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)
+🔗 [**View Live Interactive Power BI Dashboard**](https://app.powerbi.com/links/QY9mLzJ1ML?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)
 
 🔗 [**Original Dataset – Kaggle**](https://www.kaggle.com/datasets/computingvictor/transactions-fraud-datasets)
 
