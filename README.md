@@ -12,11 +12,11 @@
 
 ## 📌 About the Project
 
-**Bank Transaction Analysis** is an interactive Business Intelligence project developed using **Microsoft Power BI**, exploring 13.31 million financial transactions with a total recorded transaction value of **$571.84 million**, covering **1,219 unique clients** over the period **2010–2019**.
+**Bank Transaction Analysis** is an interactive Business Intelligence project developed using **Microsoft Power BI**, exploring **13.31 million** financial transactions with a total recorded transaction value of **$571.84 million**, covering **2,000 total clients** (**1,219 active** and **781 inactive**) over the period **2010–2019**.
 
 The project was developed and presented as part of my participation in the **DataDrip Hackathon**, sponsored by [**Qafza | قفزة**](https://www.linkedin.com/company/qafzafortech/). This experience provided an opportunity to challenge my analytical and visualization skills, transform large-scale transactional data into meaningful insights, and develop an interactive banking analytics solution.
 
-The report features a centralized **Banking Analytics Hub** with eight analytical modules, covering transaction behavior, customer demographics, card and payment preferences, financial trends, client activity, and merchant performance.
+The report features a multi-tiered **Banking Analytics Hub** branching into two dedicated sub-hubs (**Transaction And Merchant Analytics** and **Client Analytics**) with **11 analytical modules** covering transaction behavior, customer demographics, card and payment preferences, time-series trends, RFM client segmentation, cohort retention analysis, geographic performance, and merchant/client lookups.
 
 🔗 [**View Live Interactive Power BI Dashboard**](https://app.powerbi.com/links/AGVC3F3SWV?ctid=1158e2d5-dc24-41ad-abce-62841076dbde&pbi_source=linkShare)
 
@@ -27,15 +27,15 @@ The report features a centralized **Banking Analytics Hub** with eight analytica
 ## 🎯 Project Objectives
 
 1. Analyze historical banking transaction activity across multiple years.
-2. Understand customer demographics and transaction behavior.
-3. Evaluate card usage and payment method preferences.
-4. Compare deposits and withdrawals across different time periods.
-5. Examine yearly, quarterly, and monthly transaction patterns.
-6. Identify clients with the highest and lowest transaction values.
-7. Analyze transaction distribution across merchant cities.
-8. Evaluate merchant-level and client-level transaction activity.
-9. Examine transaction frequency and transaction value patterns.
-10. Develop an interactive and organized Power BI reporting experience.
+2. Understand customer demographics, credit profiles (FICO scores), and transaction behavior.
+3. Evaluate card usage, number of credit cards per client, and payment method preferences.
+4. Compare deposits and withdrawals across hourly, yearly, quarterly, and monthly cycles.
+5. Examine yearly, quarterly, and monthly transaction growth trends (YoY, QoQ, MoM).
+6. Segment clients using RFM (Recency, Frequency, Monetary) metrics and behavioral patterns.
+7. Measure client retention over time using monthly, quarterly, and yearly cohort analysis.
+8. Identify clients with the highest and lowest transaction values.
+9. Analyze transaction distribution across merchant cities and individual merchants.
+10. Deliver an organized, hierarchical Power BI navigation and reporting experience.
 
 ---
 
@@ -45,10 +45,13 @@ The report features a centralized **Banking Analytics Hub** with eight analytica
 |---|---:|
 | Total Transaction Amount | $571.84M |
 | Total Transactions | 13.31M |
-| Unique Clients | 1,219 |
+| Average Amount Per Transaction | $42.98 |
+| Total Clients | 2,000 |
+| Active Clients | 1,219 |
+| Inactive Clients | 781 |
+| Average Transactions Per Client | 10.92K |
 | Analysis Period | 2010–2019 |
-| Report Pages | 9 |
-| Analytical Modules | 8 |
+| Report Pages | 14 (3 Hubs + 11 Modules) |
 | BI Platform | Microsoft Power BI |
 
 ---
@@ -72,7 +75,7 @@ The dataset contains synthetic financial transaction records designed to simulat
 | Domain | Banking & Financial Transactions |
 | Data Granularity | Transaction-Level |
 | Transactions Analyzed | 13.31 Million |
-| Unique Clients Analyzed | 1,219 |
+| Total Clients / Active Clients | 2,000 / 1,219 |
 | Analysis Period | 2010–2019 |
 | Transaction Currency | USD |
 
@@ -88,9 +91,9 @@ The dataset contains synthetic financial transaction records designed to simulat
 
 - Synthetic financial transaction records.
 - Historical transaction activity across multiple years.
-- Customer demographic and financial attributes.
+- Customer demographic, credit card count, and FICO score attributes.
 - Debit and credit card information.
-- Merchant and payment method attributes.
+- Merchant, geographic, and payment method attributes.
 
 ### Data Authenticity Disclaimer
 
@@ -102,19 +105,24 @@ It is used in this project for educational purposes, analytical exploration, and
 
 ## 🗺️ Dashboard Navigation Quick Reference
 
-The report consists of one centralized navigation hub and eight dedicated analytical modules.
+The report consists of **1 main hub**, **2 domain sub-hubs**, and **11 dedicated analytical modules**.
 
-| Page # | Module Name | Theme | Primary Focus |
-|---|---|---|---|
-| **0** | **Banking Analytics Hub** | Centralized Hub | Interactive landing page with eight navigation cards. |
-| **1** | **Transaction Performance Overview** | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
-| **2** | **Annual Transaction Trends** | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
-| **3** | **Quarterly Transaction Trends** | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
-| **4** | **Monthly Transaction Trends** | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
-| **5** | **Client Transaction Rankings** | Navy & Cyan | Ranking the 10 highest-value and lowest-value clients. |
-| **6** | **Geographic Transaction Analysis** | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
-| **7** | **Merchant Performance Analysis** | Slate Indigo | Merchant-level transaction rankings, counts, and lookups. |
-| **8** | **Client Activity & Transaction Analysis** | Deep Maroon | Individual client transaction summaries, values, and frequency. |
+| Page # | Module Name | Section / Hub | Theme | Primary Focus |
+|---|---|---|---|---|
+| **0** | **Banking Analytics Hub** | Main Hub | Clean Light | Top-level entry point linking to Client Analytics and Transaction & Merchant Analytics. |
+| **0.1** | **Transaction And Merchant Analytics** | Sub-Hub | Clean Light | Navigation hub for 6 transaction, trend, geographic, and merchant modules. |
+| **0.2** | **Client Analytics** | Sub-Hub | Clean Light | Navigation hub for 5 client overview, segmentation, cohort, and ranking modules. |
+| **1** | **Transaction Performance Overview** | Transaction & Merchant | Forest Green | 24-hour deposit and withdrawal cycles, demographics, card and payment breakdowns. |
+| **2** | **Annual Transaction Trends** | Transaction & Merchant | Burnt Terracotta | Annual deposits vs. withdrawals, YoY Growth %, and YTD. |
+| **3** | **Quarterly Transaction Trends** | Transaction & Merchant | Ochre Gold | Quarterly transaction trends, QoQ Growth %, and QTD. |
+| **4** | **Monthly Transaction Trends** | Transaction & Merchant | Charcoal Slate | Monthly transaction trends, MoM Growth %, and MTD. |
+| **5** | **Client Transaction Rankings** | Client Analytics | Navy & Cyan | Ranking the 10 highest-value and 10 lowest-value clients. |
+| **6** | **Client Segmentation And Behavioral Performance** | Client Analytics | Olive Sage | RFM KPIs, client segments (VIP/Loyal/Potential/New/At Risk), FICO scores, day type & time of day. |
+| **7** | **Geographic Transaction Analysis** | Transaction & Merchant | Petrol Teal | Geographic transaction amounts and counts across merchant cities. |
+| **8** | **Merchant Performance Analysis** | Transaction & Merchant | Slate Indigo | Merchant-level transaction rankings, counts, and lookup tables. |
+| **9** | **Client Activity & Transaction Analysis** | Client Analytics | Deep Maroon | Individual client transaction summaries, values, and frequency. |
+| **10** | **Clients Overview** | Client Analytics | Plum Charcoal | Total/active/inactive clients, gender, age, income, credit card count, and FICO distribution. |
+| **11** | **Cohort Analysis** | Client Analytics | Slate Green | Client cohort sizes (2010–2017) and monthly, quarterly, and yearly retention rates. |
 
 ---
 
@@ -122,10 +130,26 @@ The report consists of one centralized navigation hub and eight dedicated analyt
 
 ## 🏠 0. Banking Analytics Hub
 
-A centralized landing page providing access to all eight analytical modules through custom navigation cards, icons, and interactive page navigation.
+Top-level landing page dividing the report into two focused domains: **Client Analytics** and **Transaction And Merchant Analytics**.
 
 <p align="center">
   <img src="./Screenshots/0. Banking Analytics Hub.jpg" alt="Banking Analytics Hub" width="100%" />
+</p>
+
+### 0.1 Transaction And Merchant Analytics Hub
+
+Provides direct navigation to **Transaction Performance Overview**, **Annual**, **Quarterly**, and **Monthly Transaction Trends**, **Merchant Performance Analysis**, and **Geographic Transaction Analysis**.
+
+<p align="center">
+  <img src="./Screenshots/0.1 Transaction And Merchant Analytics Hub.jpg" alt="Transaction And Merchant Analytics Hub" width="100%" />
+</p>
+
+### 0.2 Client Analytics Hub
+
+Provides direct navigation to **Clients Overview**, **Client Segmentation And Behavioral Performance**, **Client Activity And Transaction Analysis**, **Cohort Analysis**, and **Client Transaction Rankings**.
+
+<p align="center">
+  <img src="./Screenshots/0.2 Client Analytics Hub.jpg" alt="Client Analytics Hub" width="100%" />
 </p>
 
 ---
@@ -137,8 +161,8 @@ Provides an overview of transaction behavior, financial activity, customer demog
 ### Core KPIs
 
 - Total Transaction Amount: **$571.84M**
+- Average Amount Per Transaction: **$42.98**
 - Total Transactions: **13.31M**
-- Unique Clients: **1,219**
 
 ### Hourly Transaction Analysis
 
@@ -169,9 +193,9 @@ Provides an overview of transaction behavior, financial activity, customer demog
 | Card Brand | Visa | $219M |
 | Card Brand | Amex | $47M |
 | Card Brand | Discover | $18M |
-| Payment Method | Swipe | $287M |
-| Payment Method | Chip | $195M |
-| Payment Method | Online | $89M |
+| Payment Method | Swipe Transaction | $287M |
+| Payment Method | Chip Transaction | $195M |
+| Payment Method | Online Transaction | $89M |
 
 <p align="center">
   <img src="./Screenshots/1. Transaction Performance Overview.jpg" alt="Transaction Performance Overview" width="100%" />
@@ -181,11 +205,11 @@ Provides an overview of transaction behavior, financial activity, customer demog
 
 ## 📅 2. Annual Transaction Trends
 
-Evaluates annual transaction trends and compares deposits and withdrawals from 2010 to 2019.
+Evaluates annual transaction trends and compares deposits and withdrawals from 2010 to 2019 (deposits peaking at **1.33M** in 2017–2018 vs. **1.10M** in 2019).
 
 ### Key Metrics
 
-- Total Transaction Amount.
+- Total Transaction Amount (`$571.84M`).
 - Previous Year Total Amount.
 - Year-over-Year (YoY) Growth %.
 - Year-to-Date (YTD) Amount.
@@ -198,7 +222,7 @@ Evaluates annual transaction trends and compares deposits and withdrawals from 2
 
 ## 🗓️ 3. Quarterly Transaction Trends
 
-Examines quarterly deposit and withdrawal volumes, identifying seasonal transaction patterns across Q1, Q2, Q3, and Q4.
+Examines quarterly deposit and withdrawal volumes across Q1–Q4 (Q1: **3.15M** / **163K**, Q2: **3.20M** / **168K**, Q3: **3.25M** / **171K**, Q4: **3.03M** / **158K**).
 
 ### Key Metrics
 
@@ -245,9 +269,41 @@ Identifies clients with the highest and lowest transaction values using ranked t
 
 ---
 
-## 📍 6. Geographic Transaction Analysis
+## 🎯 6. Client Segmentation And Behavioral Performance
 
-Analyzes transaction amounts and transaction counts across merchant cities using interactive tables and comparative bar charts.
+Applies RFM-style segmentation and behavioral breakdowns across the client base.
+
+### Core RFM KPIs
+
+- Average of Recency: **14**
+- Average of Frequency: **11K**
+- Average of Monetary: **$469K**
+
+### Client Segments
+
+| Segment | Clients (%) | Transactions | Total Amount |
+|---|---:|---:|---:|
+| VIP | 341 (28%) | 5.8M | $273M |
+| Loyal | 244 (20%) | 2.7M | $117M |
+| Potential | 245 (20%) | 2.3M | $88M |
+| New | 279 (23%) | 1.7M | $63M |
+| At Risk | 110 (9%) | 0.7M | $31M |
+
+### Behavioral Breakdowns
+
+- **By Day Type:** Weekday **$408M** vs. Weekend **$164M**.
+- **By Time Of Day:** Evening **$344M** vs. Morning **$228M**.
+- **FICO Score Distribution:** Stacked percentage breakdown (High, Medium, Low) per segment.
+
+<p align="center">
+  <img src="./Screenshots/6. Client Segmentation And Behavioral Performance.jpg" alt="Client Segmentation And Behavioral Performance" width="100%" />
+</p>
+
+---
+
+## 📍 7. Geographic Transaction Analysis
+
+Analyzes transaction amounts and transaction counts across merchant cities using interactive lookup tables and comparative bar charts.
 
 | Merchant City | Total Amount | Transactions |
 |---|---:|---:|
@@ -260,12 +316,12 @@ Analyzes transaction amounts and transaction counts across merchant cities using
 Additional cities include Memphis, Las Vegas, Los Angeles, Minneapolis, Oakland, Orlando, Brooklyn, Dallas, and others.
 
 <p align="center">
-  <img src="./Screenshots/6. Geographic Transaction Analysis.jpg" alt="Geographic Transaction Analysis" width="100%" />
+  <img src="./Screenshots/7. Geographic Transaction Analysis.jpg" alt="Geographic Transaction Analysis" width="100%" />
 </p>
 
 ---
 
-## 🏪 7. Merchant Performance Analysis
+## 🏪 8. Merchant Performance Analysis
 
 Provides detailed merchant-level transaction analysis, including performance rankings, transaction volumes, transaction counts, horizontal bar charts, and interactive lookup tables.
 
@@ -278,12 +334,12 @@ Provides detailed merchant-level transaction analysis, including performance ran
 | Number of Transactions | Approximately 589K |
 
 <p align="center">
-  <img src="./Screenshots/7. Merchant Performance Analysis.jpg" alt="Merchant Performance Analysis" width="100%" />
+  <img src="./Screenshots/8. Merchant Performance Analysis.jpg" alt="Merchant Performance Analysis" width="100%" />
 </p>
 
 ---
 
-## 👥 8. Client Activity & Transaction Analysis
+## 👥 9. Client Activity & Transaction Analysis
 
 Provides detailed client-level transaction summaries, comparing transaction values and frequency through interactive lookup tables and horizontal bar charts.
 
@@ -298,7 +354,47 @@ Provides detailed client-level transaction summaries, comparing transaction valu
 | 5 | 464 | $1.88M |
 
 <p align="center">
-  <img src="./Screenshots/8. Client Activity & Transaction Analysis.jpg" alt="Client Activity & Transaction Analysis" width="100%" />
+  <img src="./Screenshots/9. Client Activity & Transaction Analysis.jpg" alt="Client Activity & Transaction Analysis" width="100%" />
+</p>
+
+---
+
+## 👤 10. Clients Overview
+
+Summarizes the full client base across demographics, credit card ownership, income brackets, and FICO score tiers.
+
+### Core KPIs
+
+- Total Clients: **2,000**
+- Active Clients: **1,219**
+- Inactive Clients: **781**
+- Average Transactions Per Client: **10.92K**
+
+### Highlights
+
+- **Gender:** Male **1.02K (50.8%)** vs. Female **0.98K (49.2%)**.
+- **Top Age Groups:** 45–54 (**385**), 25–34 (**359**), 35–44 (**349**).
+- **Top Credit Card Counts:** 3 cards (**449**), 1 card (**416**), 2 cards (**388**), 4 cards (**376**).
+- **Income Brackets:** $20K–$40K (**892**), $41K–$60K (**653**), $61K–$80K (**206**).
+- **FICO Score Tiers:** Medium (**1,279**), High (**640**), Low (**81**).
+
+<p align="center">
+  <img src="./Screenshots/10. Clients Overview.jpg" alt="Clients Overview" width="100%" />
+</p>
+
+---
+
+## 🔄 11. Cohort Analysis
+
+Tracks client acquisition cohorts by year of first purchase (2010–2017) alongside monthly, quarterly, and yearly customer retention rate (%) heatmaps.
+
+### Key Highlights
+
+- Largest acquisition cohort: **2010** with **1,137 clients** (including **1,083** in January 2010), followed by 2011 (**30**), 2012 (**15**), and 2013 (**12**).
+- Interactive filters for **Customer Segment**, **Age Group**, and **Gender**.
+
+<p align="center">
+  <img src="./Screenshots/11. Cohort Analysis.jpg" alt="Cohort Analysis" width="100%" />
 </p>
 
 ---
@@ -309,13 +405,13 @@ The project explores several banking and financial analytical dimensions.
 
 | Analytical Area | Business Questions |
 |---|---|
-| Transaction Behavior | When do customers perform the most transactions? |
+| Transaction Behavior | When do customers perform the most transactions (hour, day type, time of day)? |
 | Financial Activity | How do deposits and withdrawals change over time? |
-| Customer Demographics | Which age and income groups account for the largest transaction values? |
+| Customer Demographics & Credit | Which age, income, and FICO score groups dominate the client base? |
+| Client Segmentation (RFM) | Which client segments drive the highest volume and monetary value? |
+| Retention & Cohorts | How strongly do monthly, quarterly, and yearly cohorts retain over time? |
 | Payment Preferences | Which card types, brands, and payment methods are most frequently used? |
-| Client Analysis | Which clients have the highest transaction values and activity? |
-| Merchant Analysis | Which merchants account for the largest transaction volumes? |
-| Geographic Analysis | How is transaction activity distributed across merchant cities? |
+| Merchant & Geographic Analysis | Which merchants and cities account for the largest transaction volumes? |
 | Time Intelligence | How do transaction values change across yearly, quarterly, and monthly periods? |
 
 ---
@@ -342,7 +438,7 @@ The following diagram illustrates the Power BI data model, including the fact ta
 |---|---|---|
 | `transactions_data` | Fact Table | Core transaction-level records. |
 | `cards_data` | Dimension Table | Card types, brands, and card attributes. |
-| `users_data` | Dimension Table | Client demographics, including gender, age, and income. |
+| `users_data` | Dimension Table | Client demographics, including gender, age, income, and FICO score. |
 | `Date` | Date Dimension | Calendar attributes and time intelligence. |
 | `city_summary` | Summary Table | Pre-aggregated city-level transaction metrics. |
 | `client_summary` | Summary Table | Pre-aggregated client-level transaction metrics. |
@@ -447,15 +543,14 @@ IF(
 
 ### Centralized Navigation Hub
 
-- Dedicated Banking Analytics Hub.
-- Eight interactive navigation cards.
-- Custom icons and visual navigation elements.
-- Button-driven report page navigation.
+- Dedicated Banking Analytics Hub with two domain sub-hubs.
+- Interactive navigation cards across 14 report pages.
+- Custom icons and back-button navigation.
 
 ### Interactive Reporting
 
-- Year and Month slicers.
-- Quarter and Date slicers on relevant pages.
+- Year, Quarter, Month, and Date slicers on relevant pages.
+- Segment, Age Group, and Gender filters on Cohort Analysis.
 - Cross-visual filtering.
 - Interactive tables and rankings.
 - Custom report tooltips.
@@ -497,10 +592,11 @@ IF(
 
 - Custom DAX Measures.
 - Financial Transaction Analysis.
+- RFM Client Segmentation & Cohort Retention.
 - Time Intelligence.
 - YoY, QoQ, and MoM Analysis.
 - YTD, QTD, and MTD Calculations.
-- Client Ranking Analysis.
+- Client & Merchant Ranking Analysis.
 - Transaction Frequency Analysis.
 
 ---
@@ -531,10 +627,10 @@ Special thanks to **Qafza** for supporting the event and providing an opportunit
 # 🚀 How to Use
 
 1. Clone this repository or download the `.pbix` file.
-2. Open the Power BI file using Microsoft Power BI Desktop.
-3. Start from the **Banking Analytics Hub**.
-4. Select any of the eight navigation cards to access the corresponding analytical module.
-5. Use the available Year, Month, Quarter, and Date slicers to explore transaction activity.
+2. Extract `Bank_Transaction_Analysis_Screenshots.zip` into the repository root so the `Screenshots/` folder is in place (and keep `Dashboard-Cover.jpg` and `Data Model.png` inside `Screenshots/`).
+3. Open the Power BI file using Microsoft Power BI Desktop.
+4. Start from the **Banking Analytics Hub** and enter either **Client Analytics** or **Transaction And Merchant Analytics**.
+5. Use the available Year, Month, Quarter, Date, Segment, Age Group, and Gender slicers to explore transaction activity.
 6. Interact with charts, tables, and visual elements to investigate customer, merchant, and financial transaction patterns.
 
 ---
@@ -543,11 +639,11 @@ Special thanks to **Qafza** for supporting the event and providing an opportunit
 
 **Bank Transaction Analysis** demonstrates the application of Microsoft Power BI to large-scale synthetic banking transaction data through an interactive, multi-page Business Intelligence reporting solution.
 
-By combining transaction analysis, customer demographics, payment preferences, merchant performance, financial trends, data modeling, and DAX time intelligence, the project provides a structured approach to exploring historical banking activity and supporting data-driven business analysis.
+By combining transaction analysis, customer demographics, RFM segmentation, cohort retention, payment preferences, merchant performance, financial trends, data modeling, and DAX time intelligence, the project provides a structured approach to exploring historical banking activity and supporting data-driven business analysis.
 
 **Project Focus:**
 
-Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analysis | Data Modeling | Data Visualization | Business Intelligence | Power BI | DAX
+Banking Analytics | Transaction Analysis | Customer Analytics | RFM Segmentation | Cohort Analysis | Financial Analysis | Data Modeling | Data Visualization | Business Intelligence | Power BI | DAX
 
 ---
 
@@ -555,8 +651,6 @@ Banking Analytics | Transaction Analysis | Customer Analytics | Financial Analys
 
 ## 🏷️ Project Tags
 
-#BankingAnalytics #BankTransactionAnalysis #PowerBI #BusinessIntelligence #DataAnalytics #FinancialAnalytics #CustomerAnalytics #TransactionAnalysis #DataVisualization #DAX #TimeIntelligence #DataModeling #FinancialTransactions #DashboardDevelopment 
-
-
+#BankingAnalytics #BankTransactionAnalysis #PowerBI #BusinessIntelligence #DataAnalytics #FinancialAnalytics #CustomerAnalytics #CohortAnalysis #RFMSegmentation #TransactionAnalysis #DataVisualization #DAX #TimeIntelligence #DataModeling #FinancialTransactions #DashboardDevelopment
 
 **Developed and presented as part of the DataDrip Hackathon, sponsored by Qafza.**
