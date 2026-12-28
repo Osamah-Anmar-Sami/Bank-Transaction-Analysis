@@ -44,7 +44,7 @@ The report features a multi-tiered **Banking Analytics Hub** branching into two 
 |---|---:|
 | Total Transaction Amount | $571.84M |
 | Total Transactions | 13.31M |
-| Average Amount Per Transaction | $42.98 |
+| Median Amount Per Transaction | $42.98 |
 | Total Clients | 2,000 |
 | Active Clients | 1,219 |
 | Inactive Clients | 781 |
@@ -160,7 +160,7 @@ Provides an overview of transaction behavior, financial activity, customer demog
 ### Core KPIs
 
 - Total Transaction Amount: **$571.84M**
-- Average Amount Per Transaction: **$42.98**
+- Median Amount Per Transaction: **$42.98**
 - Total Transactions: **13.31M**
 
 ### Hourly Transaction Analysis
